@@ -39,10 +39,14 @@ checking them by hand takes forever.
    - From **Urza Gatherer** you need two files: the **CSV** file, which holds your cards, and the **.ugs** file, which
      holds the decks you made there.
    - From **Moxfield** you need one file: open your collection, choose **More** and then **Export CSV**.
+   - From **ManaBox** (new) you need one file: open the **Collection** tab and export a CSV file from the menu at the top
+     right. Only cards in your binders are counted. Lists and decks are left out, as the same cards may be in a binder too.
+   - From **Archidekt** (new) you need one file: open your collection, choose **Export**, and make sure the columns
+     **Quantity** and **Name** are ticked.
 2. **Drop the files on the Collection page.** Drop both Urza Gatherer files together. Its CSV file also works alone, but
-   the .ugs file doesn't. Without the .ugs file, and with Moxfield, the app can't tell which cards are already in your
+   the .ugs file doesn't. Without the .ugs file, and with the other apps, the app can't tell which cards are already in your
    decks, but you can add those yourself (see [Your own deck lists](#your-own-deck-lists)).
-   Cards marked as proxies on Moxfield aren't counted.
+   Cards marked as proxies on Moxfield or ManaBox aren't counted.
    Import from one app at a time: a new import replaces the old one.
 3. **Look through the decks.** The bar on each deck shows how much of it you own. The blue part is cards that are
    already in your own decks. Above the decks you can:
@@ -112,7 +116,8 @@ need the internet.
 
 ## What is supported now
 
-- **Collections from:** Urza Gatherer and Moxfield
+- **Collections from:** Urza Gatherer, Moxfield, ManaBox and Archidekt. The last two are new: check that the number of
+  cards looks right, and [tell me](https://github.com/frederiktoft/chaffinch-familiar-feedback/issues/new?template=problem.yml) if it doesn't.
 - **Format:** Pauper, where only cards that have been printed as commons are allowed, so decks are strong but cheap
 
 More apps and formats may come later. Commander is an idea, but it isn't available yet. Do you use another app for your
