@@ -1,10 +1,12 @@
 # Chaffinch Familiar
 
-*Finds the Magic decks hiding in your collection.*
+*Finds the Pauper decks hiding in your Magic collection.*
 
 Chaffinch Familiar is a web page for Magic: The Gathering players. You add your card collection, and it compares your
-cards with thousands of recent tournament decks. For each type of deck it shows the list you are closest to building,
+cards with thousands of recent Pauper tournament decks. For each type of deck it shows the list you are closest to building,
 which cards you are missing, and what they cost.
+
+Pauper is a format where only cards that have been printed as commons are allowed, so decks are strong but cheap.
 
 **[Open Chaffinch Familiar](https://chaffinch-familiar.app/)**. It runs in your browser: nothing to install, and no account.
 
