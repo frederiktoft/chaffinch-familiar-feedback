@@ -1,0 +1,30 @@
+name: Please support my collection app
+description: Your collection is in an app or on a site that can't be imported yet.
+title: "Import from "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Urza Gatherer and Moxfield already work. For another app, I need a small example of its export.
+  - type: input
+    id: app
+    attributes:
+      label: Which app or site?
+      placeholder: For example ManaBox or Archidekt
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: An example export
+      description: |
+        Best is a small export of about ten cards, with a foil, a two-faced card and a card in another language among them.
+        You can drag the file into this field, or paste the first lines. If GitHub refuses the file, put it in a .zip first.
+        Files here are public, so don't add your whole collection, and check that it has no private notes or prices.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How do you export from it?
+      placeholder: For example "Collection, then the menu, then Export as CSV"

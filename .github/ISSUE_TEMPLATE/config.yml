@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the guide
+    url: https://github.com/frederiktoft/chaffinch-familiar-feedback#readme
+    about: How the app works, what it supports, and where the decks and prices come from.

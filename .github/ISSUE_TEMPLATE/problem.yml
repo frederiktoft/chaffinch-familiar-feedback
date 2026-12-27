@@ -1,0 +1,49 @@
+name: Something is wrong
+description: The app shows an error, a wrong number or a strange deck, or does something unexpected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for telling me! Everything you write here is public, so please leave out anything private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you see, and what did you expect? A screenshot helps a lot.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the app?
+      options:
+        - Importing my collection
+        - The list of decks
+        - A single deck
+        - Best cards to buy
+        - Several decks at once
+        - Checking a deck list
+        - The Jankinator
+        - Somewhere else, or everywhere
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where does your collection come from?
+      options:
+        - Urza Gatherer
+        - Moxfield
+        - I haven't imported one
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Your device and browser
+      placeholder: For example iPhone with Safari, or Windows with Chrome. Is it installed as an app?
+  - type: textarea
+    id: details
+    attributes:
+      label: Card names, deck list or error message
+      description: Optional. If one card or deck is wrong, name it here. Please don't attach your whole collection.
